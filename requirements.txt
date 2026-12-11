@@ -1,0 +1,1 @@
+streamlit>=1.36\nscikit-learn>=1.4\ngoogle-genai>=1.0\n

@@ -1,0 +1,65 @@
+PT KNOWLEDGE ASSISTANT — SOURCE OF TRUTH
+Educational demonstration only; not medical advice, diagnosis, or individualized treatment.
+
+DOCUMENT 1 — EXERCISE INJURY PREVENTION
+Source: MedlinePlus, How to avoid exercise injuries
+URL: https://medlineplus.gov/ency/patientinstructions/000859.htm
+General points:
+- Start slowly and increase activity gradually.
+- Warm up before exercise and cool down afterward.
+- Use appropriate footwear and equipment.
+- Use controlled technique and allow recovery time.
+- Stop if sharp, unusual, or concerning pain occurs.
+- People with health conditions or uncertainty should seek individualized professional guidance.
+
+DOCUMENT 2 — EXERCISE AND PHYSICAL FITNESS
+Source: MedlinePlus, Exercise and Physical Fitness
+URL: https://medlineplus.gov/exerciseandphysicalfitness.html
+General points:
+- Regular physical activity supports overall health and fitness.
+- A balanced routine may include aerobic, muscle-strengthening, flexibility, and balance activities as appropriate.
+- Activity should reflect a person's current ability, health, goals, and preferences.
+- Consistency and gradual progression are generally more sustainable than sudden increases.
+
+DOCUMENT 3 — FALL PREVENTION
+Source: MedlinePlus, Exercises to help prevent falls
+URL: https://medlineplus.gov/ency/patientinstructions/000493.htm
+General points:
+- Balance and strength exercises can be part of a fall-prevention approach.
+- Use a safe environment and stable support when needed.
+- People who feel unsteady should seek professional advice about safe options.
+- Exercise selection depends on balance, strength, health, and fall history.
+
+DOCUMENT 4 — ACUTE LOW BACK PAIN
+Source: MedlinePlus, Low back pain - acute
+URL: https://medlineplus.gov/ency/article/007425.htm
+General points:
+- Low back pain has different possible causes; an online assistant cannot diagnose it.
+- Follow a healthcare professional's advice about activity and recovery.
+- New, severe, worsening, or unusual symptoms need professional assessment.
+- New loss of bowel or bladder control, significant weakness, or numbness in the groin/saddle area can be an emergency and requires immediate medical attention.
+
+DOCUMENT 5 — OUTDOOR FITNESS
+Source: MedlinePlus, Outdoor fitness routine
+URL: https://medlineplus.gov/ency/patientinstructions/000891.htm
+General points:
+- Choose activity and pace appropriate to current ability.
+- Consider weather and environmental conditions.
+- Wear suitable clothing and footwear; carry water.
+- Increase activity gradually and stop if concerning symptoms develop.
+
+DOCUMENT 6 — INDOOR FITNESS
+Source: MedlinePlus, Indoor fitness routine
+URL: https://medlineplus.gov/ency/patientinstructions/000890.htm
+General points:
+- Indoor activity can be an option when outdoor conditions are unsuitable.
+- Choose activities suited to space, equipment, ability, and health needs.
+- Keep the area uncluttered and use appropriate footwear.
+- Begin at a manageable level and progress gradually.
+
+RAG RULES
+- Answer only from retrieved passages.
+- Cite source title and URL.
+- If context does not answer the question, say: "I couldn't find that information in the project's knowledge base."
+- Never invent diagnoses, sets, repetitions, timelines, or treatment protocols.
+- Do not replace a physical therapist or other licensed clinician.
